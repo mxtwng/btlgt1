@@ -110,3 +110,4 @@ def elastic_demand(A: float = 1.0e6, k: float = 2.0, c: float = 30.0,
 def build_models() -> Dict[str, Model]:
     """Hai mo hinh chinh cua bao cao."""
     return {"linear": linear_demand(), "elastic": elastic_demand()}
+    
